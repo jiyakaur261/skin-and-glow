@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkinGlow - Beauty & Cosmetics</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #fff5f8;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(to right, #ff9eb5, #ffc3a0);
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: white;
+            padding: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #ff5e8a;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') no-repeat center center/cover;
+            height: 70vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h2 {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px;
+            border-radius: 10px;
+            font-size: 2rem;
+        }
+
+        .products {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .products h2 {
+            color: #ff5e8a;
+            margin-bottom: 30px;
+        }
+
+        .product-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .product-card {
+            background: white;
+            width: 280px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .product-card h3 {
+            margin: 15px 0 5px;
+        }
+
+        .product-card p {
+            padding: 0 15px;
+            font-size: 0.9rem;
+        }
+
+        .price {
+            color: #ff5e8a;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        button {
+            background: #ff5e8a;
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            margin-bottom: 15px;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #ff3f73;
+        }
+
+        footer {
+            background: #ff9eb5;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>SkinGlow</h1>
+        <p>Enhance Your Natural Beauty ✨</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Skincare</a>
+        <a href="#">Makeup</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Discover Premium Skincare & Makeup Products</h2>
+    </section>
+
+    <section class="products">
+        <h2>Featured Products</h2>
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883" alt="Skincare Serum">
+                <h3>Hydrating Face Serum</h3>
+                <p>Deep hydration for glowing skin.</p>
+                <div class="price">$25</div>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1585386959984-a41552262f2b" alt="Makeup Palette">
+                <h3>Luxury Makeup Palette</h3>
+                <p>Vibrant colors for every occasion.</p>
+                <div class="price">$40</div>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348" alt="Lipstick">
+                <h3>Matte Lipstick</h3>
+                <p>Long-lasting bold matte finish.</p>
+                <div class="price">$18</div>
+                <button>Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2026 SkinGlow | All Rights Reserved
+    </footer>
+
+</body>
+
+</html>

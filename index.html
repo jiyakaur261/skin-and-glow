@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">amazon</div>
+            <input type="text" placeholder="search">
+            <div class="nav-links">
+                <a href="">product</a>
+                <a href="login.html">Login</a>
+                <a href="about2.html">about</a>
+            </div>
+            <a class=" cart">🛒</a>
+        </nav>
+    </header><br>
+    <header>
+        <nav class="categories">
+            <a href="perfume.html">perfume</a>
+            <a href="face-mask.html">face mask</a>
+            <a href=" mascara.html">mascara</a>
+            <a href="nail-paint.html">nail-paint</a>
+
+        </nav>
+        <div class=" container">
+
+            <div class="products">
+                <img src=" https://m.media-amazon.com/images/I/71Wb9ZWfqOL._AC_UL320_.jpg" height="150px" width="150px">
+                <p>facemas </p>
+                $200/-
+                <button type="button"
+                    onclick="addToCart('Facemas',200,'https://m.media-amazon.com/images/I/71Wb9ZWfqOL._AC_UL320_.jpg')">Add
+                    to Cart</button>
+            </div>
+
+            <div class="products">
+                <img src="https://m.media-amazon.com/images/I/61ozrw3AeRL._AC_UL320_.jpg" height="150px" width="150px">
+                <p>lipstick</p>
+                $250/-
+                <button type="button"
+                    onclick="addToCart('lipstick',250,'https://m.media-amazon.com/images/I/61ozrw3AeRL._AC_UL320_.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://m.media-amazon.com/images/I/71IvqgYUoiL._AC_SX208_CB1169409_QL70_.jpg" height="150px"
+                    width="150px">
+                <p>face scrub</p>
+                $300/-
+                <button type="button"
+                    onclick="addToCart('face scrub',300,'https://m.media-amazon.com/images/I/71IvqgYUoiL._AC_SX208_CB1169409_QL70_.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://m.media-amazon.com/images/I/61SSD0FoULL._AC_UL320_.jpg" height="150px" width="150px">
+                <p>face cream</p>
+                $250/-
+                <button type="button"
+                    onclick="addToCart('face cream',250,'https://m.media-amazon.com/images/I/61SSD0FoULL._AC_UL320_.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://m.media-amazon.com/images/I/61ien1bvs+L._AC_UL320_.jpg" height="150px" width="150px">
+                <p>face-wash</p>
+                $150/-
+                <button type="button"
+                    onclick="addToCart('face-wash',150,'https://m.media-amazon.com/images/I/61ien1bvs+L._AC_UL320_.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://m.media-amazon.com/images/I/71IvqgYUoiL._AC_SX208_CB1169409_QL70_.jpg" height="150px"
+                    width="150px">
+                <p>face scrub</p>
+                $180/-
+                <button type="button"
+                    onclick="addToCart('face scrub',180,'https://m.media-amazon.com/images/I/71IvqgYUoiL._AC_SX208_CB1169409_QL70_.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://m.media-amazon.com/images/I/71Wb9ZWfqOL._AC_UL320_.jpg" height="150px" width="150px">
+                <p>face mask</p>
+                $220/-
+                <button type="button"
+                    onclick="addToCart('face mask',220,'https://m.media-amazon.com/images/I/71Wb9ZWfqOL._AC_UL320_.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://m.media-amazon.com/images/I/61MSZ7e7NmL._AC_UL320_.jpg" height="150px" width="150px">
+                <p>face serum</p>
+                $220/-
+                <button type="button"
+                    onclick="addToCart('face serum',220,'https://m.media-amazon.com/images/I/61MSZ7e7NmL._AC_UL320_.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://m.media-amazon.com/images/I/71uvN+4tV4L._AC_UL320_.jpg" height="150px" width="150px">
+                <p>eye shadow</p>
+                $180/-
+                <button type="button"
+                    onclick="addToCart('eye shadow',180,'https://m.media-amazon.com/images/I/71uvN+4tV4L._AC_UL320_.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://m.media-amazon.com/images/I/413yzxupVTL._AC_UL320_.jpg" height="150px" width="150px">
+                <p>eye liner</p>
+                $200/-
+                <button type="button"
+                    onclick="addToCart('eye liner',200,'https://m.media-amazon.com/images/I/413yzxupVTL._AC_UL320_.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/0/2/02b6238NYKAC00001801b_b1.jpg"
+                    height="150px" width="150px">
+                <p>nail polish</p>
+                $11/-
+                <button type="button"
+                    onclick="addToCart('nail polish',11,'https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/0/2/02b6238NYKAC00001801b_b1.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/1/f/1f594728904245704865s_1.jpg"
+                    height="150px" width="150px">
+                <p>nykaa sheet mask</p>
+                $20/-
+                <button type="button"
+                    onclick="addToCart('nykaa sheet mask',20,'https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/1/f/1f594728904245704865s_1.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/e/f/ef172a4NYKAC00003064n_1.jpg"
+                    height="150px" width="150px">
+                <p>blush</p>
+                $50/-
+                <button type="button"
+                    onclick="addToCart('blush',50,'https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/e/f/ef172a4NYKAC00003064n_1.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/c/d/cdd8b995060542723602_1.jpg"
+                    height="150px" width="150px">
+                <p>highlighter</p>
+                $15/-
+                <button type="button"
+                    onclick="addToCart('highlighter',15,'https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/c/d/cdd8b995060542723602_1.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/e/8/e82d3fd8904330902626_1.jpg"
+                    height="150px" width="150px">
+                <p>Foundation</p>
+                $20/-
+                <button type="button"
+                    onclick="addToCart('Foundation',20,'https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/e/8/e82d3fd8904330902626_1.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/e/c/ec5f897PACXX00000773_1.jpg"
+                    height="150px" width="150px">
+                <p>compact powder</p>
+                $20/-
+                <button type="button"
+                    onclick="addToCart('compact powder',20,'https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/e/c/ec5f897PACXX00000773_1.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/7/9/79ba246CHAAC00000069_1.jpg"
+                    height="150px" width="150px">
+                <p>primer</p>
+                $25/-
+                <button type="button"
+                    onclick="addToCart('primer',25,'https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/7/9/79ba246CHAAC00000069_1.jpg')">add
+                    to cart</button>
+            </div>
+            <div class="products">
+                <img src="https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/1/5/15f88c6MACXX00001723_a1.jpg"
+                    height="150px" width="150px">
+                <p>make-up setting spray</p>
+                $20/-
+                <button type="button"
+                    onclick="addToCart('make-up setting spray',20,'https://images-static.nykaa.com/media/catalog/product/tr:w-220,h-220,cm-pad_resize/1/5/15f88c6MACXX00001723_a1.jpg')">add
+                    to cart</button>
+            </div>
+        </div>
+    </header>
+</body>
+
+</html>
